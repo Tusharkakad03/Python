@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link rel="stylesheet" href="mystyle.css">
+
+<style>
+
+/* This is comment */
+
+body{
+  background-color:white;
+}
+
+h1 {
+  color: tomato;
+  text-align: center;;
+}
+
+p.back{
+  font-family: verdana;
+  font-size: 20px;
+  background-color:yellow;
+  opacity:1;
+  background-image: url("paper.gif");
+}
+
+p.dotted {border-style: dotted;
+           border-width:2px;
+           border-color:green}
+p.dashed {border-style: dashed;
+           border-width:4px;
+           border-color:red}
+p.solid {border-style: solid;
+          border-width:1px}
+p.double {border-style: double;}
+
+p.margin{
+  font-family: verdana;
+  font-size: 20px;
+  background-color:yellow;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-right: 50px;
+  margin-left: 50px;
+}
+
+p.padding{
+  background-color: lightblue;
+  padding-top: 50px;
+  padding-right: 100px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+}
+
+p.box{
+  background-color: lightgrey;
+  width: 300px;
+  border: 15px solid green;
+  padding: 50px;
+  margin: 20px;
+}
+
+p.text{
+  font-family: times new roman;
+  font-size: 20px;
+  background-color:yellow;
+  color:blue;
+  background-color:lightgrey;
+  text-align:center;
+  text-decoration-line: underline;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px red;
+}
+
+.p3 {
+  font-family: Verdana;
+  font-style: italic;
+  font-size: 20px;
+  color:green;
+}
+
+ul.a {
+  list-style-type: circle;
+}
+
+ul.b {
+  list-style-type: square;
+}
+
+ol.c {
+  list-style-type: upper-roman;
+}
+
+ol.d {
+  list-style-type: lower-alpha;
+}
+
+table, th, td {
+  border: 1px solid;
+  border-collapse: collapse;
+  width: 50%;
+  text-align: center;
+  padding: 15px;
+  border-color:red; 
+}
+
+</style>
+
+</head>
+<body>
+
+<h1 >My First CSS Example</h1><br>
+<p class="back">This is a paragraph with background properites .</p><br>
+
+<div>
+<h2 style="text-align:center; color:blue"> CSS border properties </h2>
+<p class="dotted">A dotted border.</p>
+<p class="dashed">A dashed border.</p>
+<p class="solid">A solid border.</p>
+<p class="double">A double border.</p><br>
+</div>
+
+<div>
+<h2 style="text-align:center;color:green"> CSS margin Properties </h2>
+<p class="margin">This p element has a top margin of 100px, a right margin of 150px, a bottom margin of 100px, and a left margin of 80px.</p>
+</div>
+
+<div>
+<h2 style="text-align:center;color:pink"> CSS padding Properties </h2> 
+<p class="padding">This p element has a top padding of 50px, a right padding of 30px, a bottom padding of 50px, and a left padding of 80px.</p>
+</div><br>
+
+<div>
+<h2 style="text-align:center;color:yellow">Demonstrating the Box Model</h2>
+<p class="box">This text is the content of the box. We have added a 50px padding, 20px margin and a 15px green border. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+</div><br>
+
+<div>
+<h2 style="text-align:center;color:violet"> CSS Text Properties </h2>
+<p class="text">This is an ordinary paragraph. Notice that this text is blue. </p>
+</div><br>
+
+<div>
+<h2 style="text-align:center;color:blue">CSS font-family</h1>
+<p class="p3">This is a paragraph, shown in the verdana font.</p>
+</div><br>
+
+<div>
+<h2 style="text-align:center;color:red"> CSS Lists </h2>
+<h3>Example of unordered lists:</h3>
+<ul class="a">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Coca Cola</li>
+</ul>
+
+<ul class="b">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Coca Cola</li>
+</ul>
+</div>
+
+<div>
+<h3>Example of ordered lists:</h3>
+<ol class="c">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Coca Cola</li>
+</ol>
+
+<ol class="d">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Coca Cola</li>
+</ol>
+</div>
+
+<div>
+<h2 style="text-align:center;color:cyan">CSS Table</h2>
+
+<table>
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+  </tr>
+  <tr>
+    <td>Tushar</td>
+    <td>Kakad</td>
+  </tr>
+  <tr>
+    <td>Kiran</td>
+    <td>Kakad</td>
+  </tr>
+</table>
+</div>
+
+
+</body>
+</html>
+
+
